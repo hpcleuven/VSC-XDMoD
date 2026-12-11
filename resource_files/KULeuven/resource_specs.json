@@ -126,7 +126,15 @@
         "nodes": 74,
         "processors": 2664,
         "ppn": 36,
-        "start_date": "2018-03-16"
+        "start_date": "2018-03-16",
+        "end_date": "2024-05-21"
+    },
+    {
+        "resource": "genius-skylake",
+        "nodes": 24,
+        "processors": 864,
+        "ppn": 36,
+        "start_date": "2024-05-21"
     },
     {
         "resource": "genius-skylake-gpu",
@@ -141,7 +149,8 @@
         "nodes": 120,
         "processors": 4320,
         "ppn": 36,
-        "start_date": "2019-07-01"
+        "start_date": "2019-07-01",
+        "end_date": "2026-05-19"
     },
     {
         "resource": "genius-cascadelake-gpu",
