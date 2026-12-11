@@ -134,7 +134,7 @@
         "nodes": 24,
         "processors": 864,
         "ppn": 36,
-        "start_date": "2024-05-21"
+        "start_date": "2024-05-22"
     },
     {
         "resource": "genius-skylake-gpu",
@@ -285,7 +285,7 @@
         "processors": 256,
         "ppn": 64,
         "start_date": "2024-01-01",
-        "end_date": "2025-01-01"
+        "end_date": "2024-12-31"
     },
     {
         "resource": "wice-genoa",
