@@ -272,8 +272,8 @@
     },
     {
         "resource": "wice-genoa",
-        "nodes": 4,
-        "processors": 256,
+        "nodes": 5,
+        "processors": 320,
         "ppn": 64,
         "start_date": "2024-01-01"
     },
