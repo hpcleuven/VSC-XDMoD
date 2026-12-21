@@ -72,7 +72,8 @@
         "gpu_node_count": 4,
         "gpu_processor_count": 8,
         "gpu_ppn": 2,
-        "start_date": "2018-01-01"
+        "start_date": "2018-01-01",
+        "end_date": "2026-12-31"
     },
     {
         "resource": "hydra-skylake",
