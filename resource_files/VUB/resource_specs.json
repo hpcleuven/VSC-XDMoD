@@ -50,7 +50,8 @@
         "nodes": 4,
         "ppn": 24,
         "processors": 96,
-        "start_date": "2018-01-01"
+        "start_date": "2018-01-01",
+        "end_date": "2026-12-31"
     },
     {
         "resource": "hydra-skylake",
